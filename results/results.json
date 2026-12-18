@@ -1,0 +1,14 @@
+{
+  "n_bits": 24,
+  "n_samples": 200,
+  "rho": 0.05,
+  "n_probes": 3400,
+  "exact_k1": 0.04888,
+  "exact_k3": 0.14152,
+  "flips_min_alpha": 18.96,
+  "flips_max_alpha": 0.035,
+  "last_alpha_flip": 0.3162,
+  "ratio_d1to3": 0.7602,
+  "top_overlap": 0.6127,
+  "renderer": "stdlib-png"
+}
